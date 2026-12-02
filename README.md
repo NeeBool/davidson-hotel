@@ -1,7 +1,7 @@
 # Davidson Boutique Hotel
 
-An interactive portfolio preview of the Davidson Boutique Hotel website in Antalya, Türkiye. The preview includes an English, Turkish, and Russian language switch, responsive layouts, and three photo carousels.
+The public website for Davidson Boutique Hotel in Antalya, Türkiye. It includes English, Turkish, and Russian content, room photos, and a guide to Kaleiçi.
 
-Open `index.html` in a browser to try the preview. The page, photos, and interactions are bundled in that file. The reservation button opens the live site, and the WhatsApp link uses a demo number.
+[Open the hotel website](https://neebool.github.io/davidson-hotel/)
 
-[View the live hotel website](https://davidson-hotel.higgsfield.app/)
+GitHub Pages serves `index.html` from the root of the `main` branch. The reservation buttons open the live booking form. The WhatsApp link uses a demo number.
